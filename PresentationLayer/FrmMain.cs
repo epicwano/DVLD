@@ -1,4 +1,5 @@
-﻿using PresentationLayer.Global_Classes;
+﻿using PresentationLayer.ApplicationTypes;
+using PresentationLayer.Global_Classes;
 using PresentationLayer.Login;
 using PresentationLayer.People;
 using PresentationLayer.Users;
@@ -51,6 +52,12 @@ namespace PresentationLayer
         private void changePasswordToolStripMenuItem_Click(object sender, EventArgs e)
         {
             frmChangeUserPassword frm = new frmChangeUserPassword(clsGlobal.CurrentUser.UserID);
+            frm.ShowDialog();
+        }
+
+        private void manageApplicationTypeToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            frmListApplicationTypes frm = new frmListApplicationTypes();
             frm.ShowDialog();
         }
     }

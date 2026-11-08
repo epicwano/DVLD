@@ -51,11 +51,6 @@ namespace BusinessLayer
             
         }
 
-        public static bool IsUserActive(string UserName, string Password)
-        {
-            return clsUserData.IsUserAcitve(UserName, Password);
-        }
-
         public static clsUser Find(int UserID)
         {
             string UserName = "", Password = "";
@@ -113,7 +108,10 @@ namespace BusinessLayer
             {
                 case enMode.AddNew:
                     if (_AddNewUser())
+                    {
+                        CurrentMode = enMode.Update;
                         return true;
+                    }
                     else
                         return false;
 

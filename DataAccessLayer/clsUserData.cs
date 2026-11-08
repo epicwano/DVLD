@@ -46,43 +46,6 @@ namespace DataAccessLayer
 
         }
 
-        public static bool IsUserAcitve(string UserName,string Password)
-        {
-            SqlConnection connection = new SqlConnection(clsDataAccessSettings.ConnectionString);
-
-            string Query = @"Select IsActive From Users Where UserName = @UserName And Password = @Password";
-
-            SqlCommand command = new SqlCommand(Query, connection);
-            command.Parameters.AddWithValue("@UserName", UserName);
-            command.Parameters.AddWithValue("@Password", Password);
-
-            bool IsActive = false;
-
-            try
-            {
-                connection.Open();
-
-                object Result = command.ExecuteScalar();
-                bool.TryParse(Result.ToString(), out bool IsActiveByte);
-
-                IsActive = (IsActiveByte == true);
-
-            }
-            catch
-            {
-
-                IsActive = false;
-
-            }
-            finally
-            {
-                connection.Close();
-            }
-
-            return IsActive;
-
-        }
-
         public static bool GetUserByUserID(int UserID,ref int PersonID,ref string UserName,ref string Password,ref bool IsActive)
         {
             bool IsFound = false;
