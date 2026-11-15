@@ -37,7 +37,7 @@ namespace PresentationLayer.Login
 
                 clsGlobal.CurrentUser = user;
                 this.Hide();
-                frmMain frm = new frmMain();
+                frmMain frm = new frmMain(this);
                 frm.ShowDialog();
             }
             else

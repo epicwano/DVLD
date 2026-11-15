@@ -31,9 +31,14 @@ namespace PresentationLayer.ApplicationTypes
 
             if (dgvListAllApplicationTypes.Rows.Count > 0)
             {
-                dgvListAllApplicationTypes.Columns[0].Width = 100;
-                dgvListAllApplicationTypes.Columns[1].Width = 250;
-                dgvListAllApplicationTypes.Columns[0].Width = 150;
+                dgvListAllApplicationTypes.Columns[0].HeaderText = "ID";
+                dgvListAllApplicationTypes.Columns[0].Width = 130;
+
+                dgvListAllApplicationTypes.Columns[1].HeaderText = "Title";
+                dgvListAllApplicationTypes.Columns[1].Width = 290;
+
+                dgvListAllApplicationTypes.Columns[2].HeaderText = "Fees";
+                dgvListAllApplicationTypes.Columns[2].Width = 180;
             }
 
         }

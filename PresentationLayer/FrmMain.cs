@@ -1,7 +1,9 @@
-﻿using PresentationLayer.ApplicationTypes;
+﻿using PresentationLayer.Applications.LocalDrivingLicense;
+using PresentationLayer.ApplicationTypes;
 using PresentationLayer.Global_Classes;
 using PresentationLayer.Login;
 using PresentationLayer.People;
+using PresentationLayer.Tests.TestTypes;
 using PresentationLayer.Users;
 using System;
 using System.Collections.Generic;
@@ -16,9 +18,13 @@ namespace PresentationLayer
 {
     public partial class frmMain : Form
     {
-        public frmMain()
+        Form _frmLogin;
+
+        public frmMain( Form frmlogin)
         {
             InitializeComponent();
+
+            _frmLogin = frmlogin;
         }
 
         private void peopleToolStripMenuItem_Click(object sender, EventArgs e)
@@ -29,12 +35,12 @@ namespace PresentationLayer
 
         private void signOutToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            this.Close();
-
             clsGlobal.CurrentUser = null;
-            frmLoginScreen frm = new frmLoginScreen();
-            frm.Show();
+
+            _frmLogin.Show();
+            this.Close();
         }
+
 
         private void usersToolStripMenuItem_Click(object sender, EventArgs e)
         {
@@ -58,6 +64,24 @@ namespace PresentationLayer
         private void manageApplicationTypeToolStripMenuItem_Click(object sender, EventArgs e)
         {
             frmListApplicationTypes frm = new frmListApplicationTypes();
+            frm.ShowDialog();
+        }
+
+        private void manageTestTypesToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            frmListTestTypes frm = new frmListTestTypes();
+            frm.ShowDialog();
+        }
+
+        private void localDrivingLicenseToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            frmAddOrUpdateLDLApp frm = new frmAddOrUpdateLDLApp();
+            frm.ShowDialog();
+        }
+
+        private void localDrivingLicenseApplicationsToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            frmListLocalDrivingLicesnseApplications frm = new frmListLocalDrivingLicesnseApplications();
             frm.ShowDialog();
         }
     }

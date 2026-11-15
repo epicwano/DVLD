@@ -16,6 +16,9 @@ namespace PresentationLayer.People.Controls
         public ctrlPersonCardWithFilter()
         {
             InitializeComponent();
+
+            cbFIlterBy.SelectedIndex = 0;
+
         }
 
         public int PersonID
@@ -47,7 +50,7 @@ namespace PresentationLayer.People.Controls
 
                     break;
 
-                case "NationalNO.":
+                case "NationalNO":
                     ctrlPersonCard1.LoadPersonInfo(mtxtSelectedPerson.Text);
                     break;
 

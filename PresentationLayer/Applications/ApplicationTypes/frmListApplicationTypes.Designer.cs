@@ -47,7 +47,7 @@
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Tahoma", 30F);
             this.label1.ForeColor = System.Drawing.Color.Red;
-            this.label1.Location = new System.Drawing.Point(236, 291);
+            this.label1.Location = new System.Drawing.Point(153, 297);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(479, 48);
             this.label1.TabIndex = 1;
@@ -56,7 +56,7 @@
             // pictureBox1
             // 
             this.pictureBox1.Image = global::PresentationLayer.Properties.Resources.Application_Types_512;
-            this.pictureBox1.Location = new System.Drawing.Point(229, 12);
+            this.pictureBox1.Location = new System.Drawing.Point(141, 12);
             this.pictureBox1.Name = "pictureBox1";
             this.pictureBox1.Size = new System.Drawing.Size(501, 265);
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -67,12 +67,13 @@
             // 
             this.dgvListAllApplicationTypes.AllowUserToAddRows = false;
             this.dgvListAllApplicationTypes.AllowUserToDeleteRows = false;
+            this.dgvListAllApplicationTypes.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dgvListAllApplicationTypes.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvListAllApplicationTypes.ContextMenuStrip = this.contextMenuStrip1;
-            this.dgvListAllApplicationTypes.Location = new System.Drawing.Point(105, 388);
+            this.dgvListAllApplicationTypes.Location = new System.Drawing.Point(39, 377);
             this.dgvListAllApplicationTypes.Name = "dgvListAllApplicationTypes";
             this.dgvListAllApplicationTypes.ReadOnly = true;
-            this.dgvListAllApplicationTypes.Size = new System.Drawing.Size(718, 320);
+            this.dgvListAllApplicationTypes.Size = new System.Drawing.Size(718, 225);
             this.dgvListAllApplicationTypes.TabIndex = 2;
             // 
             // contextMenuStrip1
@@ -93,7 +94,7 @@
             // 
             this.label2.AutoSize = true;
             this.label2.Font = new System.Drawing.Font("Tahoma", 14F);
-            this.label2.Location = new System.Drawing.Point(112, 718);
+            this.label2.Location = new System.Drawing.Point(54, 676);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(97, 23);
             this.label2.TabIndex = 3;
@@ -103,7 +104,7 @@
             // 
             this.lblTotalRecords.AutoSize = true;
             this.lblTotalRecords.Font = new System.Drawing.Font("Tahoma", 14F);
-            this.lblTotalRecords.Location = new System.Drawing.Point(225, 718);
+            this.lblTotalRecords.Location = new System.Drawing.Point(167, 676);
             this.lblTotalRecords.Name = "lblTotalRecords";
             this.lblTotalRecords.Size = new System.Drawing.Size(37, 23);
             this.lblTotalRecords.TabIndex = 4;
@@ -113,7 +114,7 @@
             // 
             this.btnClose.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnClose.Image = global::PresentationLayer.Properties.Resources.cross_32;
-            this.btnClose.Location = new System.Drawing.Point(794, 43);
+            this.btnClose.Location = new System.Drawing.Point(572, 658);
             this.btnClose.Name = "btnClose";
             this.btnClose.Size = new System.Drawing.Size(154, 64);
             this.btnClose.TabIndex = 5;
@@ -125,7 +126,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.ButtonFace;
-            this.ClientSize = new System.Drawing.Size(969, 750);
+            this.ClientSize = new System.Drawing.Size(801, 750);
             this.Controls.Add(this.btnClose);
             this.Controls.Add(this.lblTotalRecords);
             this.Controls.Add(this.label2);

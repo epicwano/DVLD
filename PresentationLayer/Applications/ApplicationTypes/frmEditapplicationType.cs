@@ -30,10 +30,13 @@ namespace PresentationLayer.ApplicationTypes
         {
             _ApplicationType = clsApplicationType.Find(_ApplicationTypeID);
 
-            lblID.Text = _ApplicationType.ApplicationTypeID.ToString();
+            if (_ApplicationType != null)
+            {
+                lblID.Text = _ApplicationType.ApplicationTypeID.ToString();
 
-            txtTitle.Text = _ApplicationType.ApplicationTypeTitle;
-            txtFees.Text = _ApplicationType.ApplicationFees.ToString();
+                txtTitle.Text = _ApplicationType.ApplicationTypeTitle;
+                txtFees.Text = _ApplicationType.ApplicationFees.ToString();
+            }
 
         }
 
@@ -56,7 +59,8 @@ namespace PresentationLayer.ApplicationTypes
 
             if (_ApplicationType.Update())
                 MessageBox.Show("Data Updated Succssefully.", "Confirmtion", MessageBoxButtons.OK, MessageBoxIcon.Information);
-
+            else
+                MessageBox.Show("Error Occured While Updating Data.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
 
         }
 
